@@ -4,11 +4,11 @@ Computer science student at Université Paris Dauphine-PSL. I build web products
 
 ## Projects
 
-### Pi Lab — [pilab.app](https://pilab.app)
+### Pi Lab *(in development)*
 Co-founder. AI-powered math practice web app (middle school to master's level) that turns students' own course material into corrected exercises and revision tools.
-`Next.js` `TypeScript` `Supabase` `Python` `Generative AI` — *private code, demo on request*
+`Next.js` `TypeScript` `Supabase` `Python` `Generative AI` — *private code*
 
-### Insider SaaS Platform
+### Insider SaaS Platform *(in development)*
 Project lead. Web platform for a financial markets mentoring company: program sales, student area and team dashboard.
 `Next.js` `TypeScript` `Supabase` `Vercel` — *private code*
 
