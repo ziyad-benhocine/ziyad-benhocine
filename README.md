@@ -1,24 +1,24 @@
 # Ziyad Benhocine
 
-Étudiant en informatique à l'Université Paris Dauphine-PSL. Je construis des produits web de bout en bout, de l'idée au déploiement, souvent avec des outils d'IA.
+Computer science student at Université Paris Dauphine-PSL. I build web products end to end, from idea to deployment, often with AI tools.
 
-## Projets
+## Projects
 
 ### Pi Lab — [pilab.app](https://pilab.app)
-Cofondateur. Application web d'entraînement en mathématiques (collège au master) qui transforme les cours de l'élève en exercices corrigés et en outils de révision grâce à l'IA.
-`Next.js` `TypeScript` `Supabase` `Python` `IA générative` — *code privé, démo sur demande*
+Co-founder. AI-powered math practice web app (middle school to master's level) that turns students' own course material into corrected exercises and revision tools.
+`Next.js` `TypeScript` `Supabase` `Python` `Generative AI` — *private code, demo on request*
 
-### Plateforme SaaS Insider
-Responsable du projet. Plateforme web d'une entreprise de mentorat en finance de marché : vente des programmes, espace élève et espace équipe.
-`Next.js` `TypeScript` `Supabase` `Vercel` — *code privé*
+### Insider SaaS Platform
+Project lead. Web platform for a financial markets mentoring company: program sales, student area and team dashboard.
+`Next.js` `TypeScript` `Supabase` `Vercel` — *private code*
 
-### Insider Coaching — automatisations
-Conception et maintenance des automatisations internes de l'entreprise (tâches planifiées par IA, scénarios d'automatisation, bot Discord).
-`API d'IA générative` `Make` `Discord API` — *code privé*
+### Insider Coaching — Automations
+Design and maintenance of the company's internal automations (AI-scheduled tasks, automation workflows, Discord bot).
+`Generative AI APIs` `Make` `Discord API` — *private code*
 
-### [Recherche d'images médicales par le contenu (CBIR)](https://github.com/ziyadbenhocine2-code/cbir-imagerie-medicale)
-Moteur de recherche d'images radiologiques par similarité (couleur, texture, moments de Hu, luminosité), avec filtres par examen et région anatomique, recherche incrémentale et interface graphique.
+### [Content-Based Medical Image Retrieval (CBIR)](https://github.com/ziyadbenhocine2-code/cbir-imagerie-medicale)
+Search engine for radiology images by similarity (color, texture, Hu moments, brightness), with filters by exam type and body region, incremental search and a graphical interface.
 `Python` `OpenCV` `NumPy` `CustomTkinter` `pytest`
 
 ## Contact
-- E-mail : ziyad.benhocine@gmail.com
+- Email: ziyad.benhocine@gmail.com
