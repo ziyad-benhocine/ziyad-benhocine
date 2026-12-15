@@ -21,4 +21,4 @@ Search engine for radiology images by similarity (color, texture, Hu moments, br
 `Python` `OpenCV` `NumPy` `CustomTkinter` `pytest`
 
 ## Contact
-- Email: ziyad.benhocine@gmail.com
+- Email: ziyad.benhocine@dauphine.eu
