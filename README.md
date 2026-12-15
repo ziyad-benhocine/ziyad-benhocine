@@ -12,8 +12,9 @@ Students import their own course material (PDFs, photos) and get practice tailor
 - Revision tools built from the student's own courses: summaries, flashcards, mock exams
 - Personal tutor mode that explains concepts and answers questions
 - Gamification to keep students practicing every day
+- Technical: PDF and photo course parsing, LaTeX math rendering, row-level security in PostgreSQL, automatic secret scanning before every commit and push
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase` `Python` `Generative AI` — *private code*
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase / PostgreSQL` `Python` `KaTeX` `Generative AI` — *private code*
 
 ### Insider SaaS Platform *(in development)*
 **Project lead** — Web platform for Insider Coaching, a financial markets mentoring company.
@@ -22,8 +23,9 @@ One application bringing together program sales, the student area and the team's
 - Architecture and full-stack development
 - Passwordless authentication, role-based access control and database security policies
 - Automated tests, protected branches and review workflow before each release
+- Technical: one-time code sign-in, versioned database migrations, continuous integration with GitHub Actions
 
-`Next.js` `TypeScript` `Supabase / PostgreSQL` `Vercel` — *private code*
+`Next.js` `TypeScript` `Supabase / PostgreSQL` `Vercel` `GitHub Actions` — *private code*
 
 ### Insider Coaching — Automations
 **In charge of internal automations** for the same company.
