@@ -16,7 +16,7 @@ Project lead. Web platform for a financial markets mentoring company: program sa
 Design and maintenance of the company's internal automations (AI-scheduled tasks, automation workflows, Discord bot).
 `Generative AI APIs` `Make` `Discord API` — *private code*
 
-### [Content-Based Medical Image Retrieval (CBIR)](https://github.com/ziyadbenhocine2-code/cbir-imagerie-medicale)
+### [Content-Based Medical Image Retrieval (CBIR)](https://github.com/ziyad-benhocine/cbir-imagerie-medicale)
 Search engine for radiology images by similarity (color, texture, Hu moments, brightness), with filters by exam type and body region, incremental search and a graphical interface.
 `Python` `OpenCV` `NumPy` `CustomTkinter` `pytest`
 
